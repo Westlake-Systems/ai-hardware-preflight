@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "westlake-systems": {
+      "type": "http",
+      "url": "https://westlakesys.com/mcp"
+    }
+  }
+}
